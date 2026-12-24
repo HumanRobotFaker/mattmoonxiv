@@ -14,10 +14,11 @@ body {
 }
 
 p {
+  
   font-family: inherit; /* Keeps Georgia for stories */
   font-size: 1rem;    /* Tracks body font-size (18px desktop, 17px mobile) */
   font-weight: normal;
-  margin-top: 0;
+  margin-top: ;
   margin-bottom: 1.15em;
 }
 
@@ -25,6 +26,7 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+  margin-bottom: 1.15em;
 }
 
 .story-container {
