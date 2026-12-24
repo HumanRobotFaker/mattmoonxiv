@@ -29,6 +29,10 @@ img {
   margin-bottom: 1.15em;
 }
 
+:hover img {
+  filter: brightness(1.1);
+}
+
 .story-container {
   width: 100%;
   max-width: 65ch;
