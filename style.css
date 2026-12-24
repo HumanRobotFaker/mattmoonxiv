@@ -56,77 +56,51 @@ img {
 }
 
 /*  buttons for site navigation */
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 1.25rem auto;
+  padding: 0 0.75rem;
+}
 
 .btn {
+  display: inline-block;
+  flex: 0 0 auto;          /* Stops flex from crushing buttons on narrow screens */
   border: 2px solid black;
   background-color: white;
   color: black;
-  padding: 14px 28px;
-  font-size: 16px;
+  padding: 0.85em 1.5em;   /* ~14px 24px at 16px, scales if font-size changes */
+  font-size: 1rem;         /* 16px */
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
   cursor: pointer;
 }
 
-/* Green */
-.stories {
-  border-color: #04AA6D;
-  color: green;
-}
+/* Keep your existing color classes below */
+.stories { border-color: #04AA6D; color: green; }
+.stories:hover { background-color: #04AA6D; color: white; }
 
-.stories:hover {
-  background-color: #04AA6D;
-  color: white;
-}
+.poems { border-color: #2196F3; color: dodgerblue; }
+.poems:hover { background: #2196F3; color: white; }
 
-/* Blue */
-.poems {
-  border-color: #2196F3;
-  color: dodgerblue;
-}
+.biography { border-color: #ff9800; color: orange; }
+.biography:hover { background: #ff9800; color: white; }
 
-.poems:hover {
-  background: #2196F3;
-  color: white;
-}
+.visualArt { border-color: #f44336; color: red; }
+.visualArt:hover { background: #f44336; color: white; }
 
-/* Orange */
-.biography {
-  border-color: #ff9800;
-  color: orange;
-}
+.mwf { border-color: darkviolet; color: darkviolet; }
+.mwf:hover { background: darkviolet; color: white; }
 
-.biography:hover {
-  background: #ff9800;
-  color: white;
-}
+.newsUpdates { border-color: #e7e7e7; color: black; }
+.newsUpdates:hover { background: black; color: white; }
 
-/* Red */
-.visualArt {
-  border-color: #f44336;
-  color: red;
-}
-
-.visualArt:hover {
-  background: #f44336;
-  color: white;
-}
-
-/* Gray */
-.mwf {
-  border-color: darkviolet;
-  color: darkviolet;
-}
-
-.mwf:hover {
-  background: darkviolet;
-  color: white;
-}
-/* Purple */
-.newsUpdates {
-  border-color: #e7e7e7;
-  color: black;
-}
-
-.newsUpdates:hover {
-  background: black;
-  color: white;
+@media (max-width: 600px) {
+  .btn {
+    padding: 0.75em 1.1em;
+    font-size: 0.95rem;
+  }
 }
