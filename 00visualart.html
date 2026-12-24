@@ -4,6 +4,108 @@
     <title>Matt Moon XIV</title>
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Gallery-specific layout (can live in styles.css) */
+    .gallery-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .thumb-link {
+      display: block;
+      border: 1px solid #333;
+      background: #111;
+      overflow: hidden;
+    }
+
+    .thumb-link img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      margin: 0;
+    }
+
+    .thumb-link:focus-visible {
+      outline: 2px solid #f44336;
+      outline-offset: 3px;
+    }
+
+    /* Pure-CSS Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.92);
+      padding: 1.5rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox:target {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(92vw, 1100px);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 78vh;
+      width: auto;
+      height: auto;
+      margin: 0;
+      border: 1px solid #444;
+    }
+
+    .lightbox-caption {
+      color: #e6e6e6;
+      font-size: 0.95rem;
+      text-align: center;
+      margin: 0;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 1rem;
+      right: 1rem;
+      color: #fff;
+      background: #1b1b1b;
+      border: 1px solid #666;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-size: 1.25rem;
+      line-height: 1;
+      padding: 0.55rem 0.85rem;
+    }
+
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+    }
+
+    @media (max-width: 600px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+      }
+    }
+    </style>
 </head>
 <body>  
 <main class="story-container">
@@ -17,14 +119,61 @@
     <h1>Visual Art</h1>
 <p> <i> Updated on 24 December 2026 @ 9h29</i></p>
 <ul>
-    <li></li>
-    <li></li>
-    <li></li>
-    <li></li>
-    <li></li>
-    <li></li>
-    <li></li>
-    <li></li>
+<main id="gallery" class="gallery-wrap">
+    <h1>Visual Art</h1>
+
+    <div class="gallery-grid">
+      <a class="thumb-link" href="#art-1">
+        <img src="pics/CrayonClubScene.png" alt="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
+      </a>
+      <a class="thumb-link" href="#art-2">
+        <img src="pics/angryAtMexicanRestaurant-crayon.png" alt="Angry at Mexican Restaurant, circa 2008.">
+      </a>
+      <a class="thumb-link" href="#art-3">
+        <img src="pics/fightAmongstFriends-crayon.png" alt="Fight Amongst Friends, circa 2004.">
+      </a>
+            <a class="thumb-link" href="#art-4">
+        <img src="pics/matt-teacher.gif" alt="Matt as a teacher, circa 2023.">
+      </a>
+    </div>
+  </main>
+
+  <!-- Lightbox Overlays -->
+  <div id="art-1" class="lightbox" role="dialog" aria-modal="true" aria-label="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
+    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+    <div class="lightbox-inner">
+      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
+      <img src="pics/CrayonClubScene.png" alt="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
+      <p class="lightbox-caption">Crayon Colouring Club at Kafe Keuroac, circa 2007.</p>
+    </div>
+  </div>
+
+  <div id="art-2" class="lightbox" role="dialog" aria-modal="true" aria-label="Angry at Mexican Restaurant, circa 2008.">
+    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+    <div class="lightbox-inner">
+      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
+      <img src="pics/angryAtMexicanRestaurant-crayon.png" alt="Angry at Mexican Restaurant, circa 2008.">
+      <p class="lightbox-caption">Angry at Mexican Restaurant, circa 2008.</p>
+    </div>
+  </div>
+
+  <div id="art-3" class="lightbox" role="dialog" aria-modal="true" aria-label="Fight Amongst Friends, circa 2004.">
+    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+    <div class="lightbox-inner">
+      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
+      <img src="pics/fightAmongstFriends-crayon.png" alt="Fight Amongst Friends, circa 2004.">
+      <p class="lightbox-caption">Fight Amongst Friends, circa 2004.</p>
+    </div>
+  </div>
+
+  <div id="art-4" class="lightbox" role="dialog" aria-modal="true" aria-label="Matt as a teacher, circa 2023.">
+    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+    <div class="lightbox-inner">
+      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
+      <img src="pics/matt-teacher.gif" alt="Matt as a teacher, circa 2023.">
+      <p class="lightbox-caption">Matt as a teacher, circa 2023.</p>
+    </div>
+  </div>
 
 </ul>
 
