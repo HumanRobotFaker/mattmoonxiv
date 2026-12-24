@@ -1,18 +1,49 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 body {
-
-    background-color: black;
-    color: white;
-    margin-left: 20%;
-    margin-right: 20%;
-    margin-top: 5%;
-
-};
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+  line-height: 1.65;
+  font-size: 18px;
+  color: #e6e6e6;
+  background-color: #000;
+  overflow-wrap: break-word;
+}
 
 p {
+  font-family: inherit; /* Keeps Georgia for stories */
+  font-size: 1rem;    /* Tracks body font-size (18px desktop, 17px mobile) */
+  font-weight: normal;
+  margin-top: 0;
+  margin-bottom: 1.15em;
+}
 
-    font-size: 16px;
-    font-family: Arial, sans-serif;
-    font-weight: normal;
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 
+.story-container {
+  width: 100%;
+  max-width: 65ch;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
 
+@media (max-width: 600px) {
+  body {
+    font-size: 17px;
+  }
+
+  .story-container {
+    padding: 1.25rem 1rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
 }
