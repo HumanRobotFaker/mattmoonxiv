@@ -104,3 +104,36 @@ img {
     font-size: 0.95rem;
   }
 }
+
+a {
+  color: #2196F3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color:aqua;
+
+}
+
+.newspaperText {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: white;
+  background-color: black;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  margin-top: 1rem;
+}
+
+.letterWritingText {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #000;
+  background-color: #fff;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  margin-top: 1rem;
+}
