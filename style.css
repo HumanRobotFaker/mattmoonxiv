@@ -137,3 +137,9 @@ a:hover {
   border: 1px solid #ccc;
   margin-top: 1rem;
 }
+
+  ul.no-bullets {
+    list-style-type: none; /* Removes bullets */
+    padding: 0;            /* Removes default left indentation */
+    margin: 0;             /* Removes default top/bottom spacing */
+  }
