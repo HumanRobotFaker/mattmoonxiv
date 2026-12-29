@@ -166,7 +166,7 @@ a:hover {
     summary.bio-question {
       cursor: pointer;
       padding: 0.95rem 1.15rem;
-      font-family: 'Courier New', Courier, monospace
+      font-family: 'Courier New', Courier, monospace;
       font-size: 1.05rem;
       font-weight: bold;
       color: #e6e6e6;
@@ -224,3 +224,25 @@ a:hover {
       margin-top: -0.5rem;
       margin-bottom: 1rem;
     }
+
+.poem {
+  max-width: 65ch;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e6e6e6;
+  line-height: 1.65;
+}
+
+.stanza {
+  margin: 0 0 1.5rem 0; /* space between stanzas */
+  padding-left: 1.5rem; /* hanging indent setup */
+  text-indent: -1.5rem; /* pulls the start of each line back left */
+}
+.poem-free {
+  white-space: pre-wrap;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 65ch;
+}
