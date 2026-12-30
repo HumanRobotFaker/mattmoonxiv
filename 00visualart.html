@@ -1,11 +1,11 @@
-
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Matt Moon XIV</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        /* Gallery-specific layout (can live in styles.css) */
+  <meta charset="utf-8">
+  <title>Matt Moon XIV — Visual Art</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
     .gallery-wrap {
       max-width: 960px;
       margin: 0 auto;
@@ -26,6 +26,7 @@
     }
 
     .thumb-link img {
+      display: block;
       width: 100%;
       aspect-ratio: 4 / 3;
       object-fit: cover;
@@ -91,12 +92,17 @@
       font-size: 1.25rem;
       line-height: 1;
       padding: 0.55rem 0.85rem;
+      z-index: 1002;
     }
 
     .lightbox-backdrop {
       position: fixed;
       inset: 0;
-      z-index: -1;
+      z-index: 1000;
+    }
+
+    .lightbox-inner {
+      z-index: 1001;
     }
 
     @media (max-width: 600px) {
@@ -105,204 +111,166 @@
         gap: 0.65rem;
       }
     }
-    </style>
+  </style>
 </head>
-<body>  
-<main class="story-container">
-<button class="btn stories" onclick="window.location.href='00stories.html'">Stories</button>
-<button class="btn poems" onclick="window.location.href='00poems.html'">Poems</button>
-<button class="btn biography" onclick="window.location.href='00biography.html'">Biography</button>
-<button class="btn visualArt" onclick="window.location.href='00visualart.html'">Visual Art</button>
-<button class="btn mwf" onclick="window.location.href='00mwf.html'">M.W.F.</button>
-<button class="btn newsUpdates" onclick="window.location.href='00bopl.html'">BOPL</button>
+<body>
+  <main class="story-container">
+    <nav class="site-nav" aria-label="Primary">
+      <button class="btn stories" type="button" onclick="window.location.href='00stories.html'">Stories</button>
+      <button class="btn poems" type="button" onclick="window.location.href='00poems.html'">Poems</button>
+      <button class="btn biography" type="button" onclick="window.location.href='00biography.html'">Biography</button>
+      <button class="btn visualArt" type="button" onclick="window.location.href='00visualart.html'">Visual Art</button>
+      <button class="btn mwf" type="button" onclick="window.location.href='00mwf.html'">M.W.F.</button>
+      <button class="btn newsUpdates" type="button" onclick="window.location.href='00bopl.html'">BOPL</button>
+    </nav>
 
     <h1>Visual Art</h1>
-<p> <i> Updated on 30 December 2026 @ 17:37</i></p>
-<ul>
-<main id="gallery" class="gallery-wrap">
+    <p><i>Updated on 30 December 2026 @ 17:37</i></p>
 
-    <div class="gallery-grid">
-      <a class="thumb-link" href="#art-1">
+    <section id="gallery" class="gallery-wrap" aria-label="Visual Art Gallery">
+      <div class="gallery-grid">
+        <a class="thumb-link" href="#art-1"><img src="pics/CrayonClubScene.png" alt="Crayon Colouring Club at Kafe Keuroac, circa 2007."></a>
+        <a class="thumb-link" href="#art-2"><img src="pics/angryAtMexicanRestaurant-crayon.png" alt="Angry at Mexican Restaurant, circa 2008."></a>
+        <a class="thumb-link" href="#art-3"><img src="pics/fightAmongstFriends-crayon.png" alt="Fight Amongst Friends, circa 2004."></a>
+        <a class="thumb-link" href="#art-4"><img src="pics/matt-teacher.gif" alt="Matt as a teacher, circa 2023."></a>
+        <a class="thumb-link" href="#art-5"><img src="pics/complaintStore-crayon.png" alt="Welcome to the Complaint Store, circa 2008."></a>
+        <a class="thumb-link" href="#art-6"><img src="pics/ghostmotel-crayon.png" alt="Ghost Motel, circa 2003."></a>
+        <a class="thumb-link" href="#art-7"><img src="pics/NetflixLounging.png" alt="Netflix Lounging, circa 2026."></a>
+        <a class="thumb-link" href="#art-8"><img src="pics/picassoWriting-crayon.png" alt="Picasso Writing, circa 2003."></a>
+        <a class="thumb-link" href="#art-9"><img src="pics/CollegeFootball.png" alt="College Football, circa 2006."></a>
+        <a class="thumb-link" href="#art-10"><img src="pics/BlackAndWhite—StormHorizon.png" alt="Storm of Horizon, circa 2026."></a>
+        <a class="thumb-link" href="#art-11"><img src="pics/HectorBedroom.png" alt="Bedroom of Hector Chavez, circa 2023."></a>
+        <a class="thumb-link" href="#art-12"><img src="pics/intrusiveThoughts.gif" alt="Intrusive Thoughts, circa 2026."></a>
+        <a class="thumb-link" href="#art-13"><img src="pics/DanceOnCD.png" alt="Laser Projected Ballet, circa 2015."></a>
+      </div>
+    </section>
+
+    <!-- Lightbox Overlays -->
+    <div id="art-1" class="lightbox" role="dialog" aria-modal="true" aria-label="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/CrayonClubScene.png" alt="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
-      </a>
+        <p class="lightbox-caption">Crayon Colouring Club at Kafe Keuroac, circa 2007.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-2">
+    <div id="art-2" class="lightbox" role="dialog" aria-modal="true" aria-label="Angry at Mexican Restaurant, circa 2008.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/angryAtMexicanRestaurant-crayon.png" alt="Angry at Mexican Restaurant, circa 2008.">
-      </a>
+        <p class="lightbox-caption">Angry at Mexican Restaurant, circa 2008.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-3">
+    <div id="art-3" class="lightbox" role="dialog" aria-modal="true" aria-label="Fight Amongst Friends, circa 2004.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/fightAmongstFriends-crayon.png" alt="Fight Amongst Friends, circa 2004.">
-      </a>
+        <p class="lightbox-caption">Fight Amongst Friends, circa 2004.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-4">
+    <div id="art-4" class="lightbox" role="dialog" aria-modal="true" aria-label="Matt as a teacher, circa 2023.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/matt-teacher.gif" alt="Matt as a teacher, circa 2023.">
-      </a>
+        <p class="lightbox-caption">Matt as a teacher, circa 2023.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-5">
+    <div id="art-5" class="lightbox" role="dialog" aria-modal="true" aria-label="Welcome to the Complaint Store, circa 2008.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/complaintStore-crayon.png" alt="Welcome to the Complaint Store, circa 2008.">
-      </a>
+        <p class="lightbox-caption">Welcome to the Complaint Store, circa 2008.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-6">
+    <div id="art-6" class="lightbox" role="dialog" aria-modal="true" aria-label="Ghost Motel, circa 2003.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/ghostmotel-crayon.png" alt="Ghost Motel, circa 2003.">
-      </a>
+        <p class="lightbox-caption">Ghost Motel, circa 2003.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-7">
+    <div id="art-7" class="lightbox" role="dialog" aria-modal="true" aria-label="Netflix Lounging, circa 2026.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/NetflixLounging.png" alt="Netflix Lounging, circa 2026.">
-      </a>
+        <p class="lightbox-caption">Netflix Lounging, circa 2026.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-8">
+    <div id="art-8" class="lightbox" role="dialog" aria-modal="true" aria-label="Picasso Writing, circa 2003.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/picassoWriting-crayon.png" alt="Picasso Writing, circa 2003.">
-      </a>
+        <p class="lightbox-caption">Picasso Writing, circa 2003.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-9">
+    <div id="art-9" class="lightbox" role="dialog" aria-modal="true" aria-label="College Football, circa 2006.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/CollegeFootball.png" alt="College Football, circa 2006.">
-      </a>
+        <p class="lightbox-caption">College Football, circa 2006.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-10">
+    <div id="art-10" class="lightbox" role="dialog" aria-modal="true" aria-label="Storm of Horizon, circa 2026.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/BlackAndWhite—StormHorizon.png" alt="Storm of Horizon, circa 2026.">
-      </a>
+        <p class="lightbox-caption">Storm of Horizon, circa 2026.</p>
+      </div>
+    </div>
 
-      <a class="thumb-link" href="#art-11">
+    <div id="art-11" class="lightbox" role="dialog" aria-modal="true" aria-label="Bedroom of Hector Chavez, circa 2023.">
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
         <img src="pics/HectorBedroom.png" alt="Bedroom of Hector Chavez, circa 2023.">
-      </a>
-
-      <a class="thumb-link" href="#art-12">
-        <img src="pics/intrusiveThoughts.gif" alt="Intrusive Thoughts, circa 2026.">
-      </a>
-        <a class="thumb-link" href="#art-13">
-        <img src="pics/DanceOnCD.png" alt="Laser Projected Ballet, circa 2015">
-      </a>
+        <p class="lightbox-caption">Bedroom of Hector Chavez, circa 2023.</p>
+      </div>
     </div>
-  </main>
-
-  <!-- Lightbox Overlays -->
-  <div id="art-1" class="lightbox" role="dialog" aria-modal="true" aria-label="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/CrayonClubScene.png" alt="Crayon Colouring Club at Kafe Keuroac, circa 2007.">
-      <p class="lightbox-caption">Crayon Colouring Club at Kafe Keuroac, circa 2007.</p>
-    </div>
-  </div>
-
-  <div id="art-2" class="lightbox" role="dialog" aria-modal="true" aria-label="Angry at Mexican Restaurant, circa 2008.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/angryAtMexicanRestaurant-crayon.png" alt="Angry at Mexican Restaurant, circa 2008.">
-      <p class="lightbox-caption">Angry at Mexican Restaurant, circa 2008.</p>
-    </div>
-  </div>
-
-  <div id="art-3" class="lightbox" role="dialog" aria-modal="true" aria-label="Fight Amongst Friends, circa 2004.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/fightAmongstFriends-crayon.png" alt="Fight Amongst Friends, circa 2004.">
-      <p class="lightbox-caption">Fight Amongst Friends, circa 2004.</p>
-    </div>
-  </div>
-
-  <div id="art-4" class="lightbox" role="dialog" aria-modal="true" aria-label="Matt as a teacher, circa 2023.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/matt-teacher.gif" alt="Matt as a teacher, circa 2023.">
-      <p class="lightbox-caption">Matt as a teacher, circa 2023.</p>
-    </div>
-  </div>
-
-  <div id="art-5" class="lightbox" role="dialog" aria-modal="true" aria-label="Welcome to the Complaint Store, circa 2008.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/complaintStore-crayon.png" alt="Welcome to the Complaint Store, circa 2008.">
-      <p class="lightbox-caption">Welcome to the Complaint Store, circa 2008.</p>
-    </div>
-  </div>
-
-  <div id="art-6" class="lightbox" role="dialog" aria-modal="true" aria-label="Ghost Motel, circa 2003.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/ghostmotel-crayon.png" alt="Ghost Motel, circa 2003.">
-      <p class="lightbox-caption">Ghost Motel, circa 2003.</p>
-    </div>
-  </div>
-
-
-  <div id="art-7" class="lightbox" role="dialog" aria-modal="true" aria-label="Netflix Lounging, circa 2026.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/NetflixLounging.png" alt="Netflix Lounging, circa 2026.">
-      <p class="lightbox-caption">Netflix Lounging, circa 2026.</p>
-    </div>
-  </div>
-
-
-  <div id="art-8" class="lightbox" role="dialog" aria-modal="true" aria-label="Picasso Writing, circa 2003.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/picassoWriting-crayon.png" alt="Picasso Writing, circa 2003.">
-      <p class="lightbox-caption">Picasso Writing, circa 2003.</p>
-    </div>
-  </div>
-
-  <div id="art-9" class="lightbox" role="dialog" aria-modal="true" aria-label="College Football, circa 2006.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/CollegeFootball.png" alt="College Football, circa 2006.">
-      <p class="lightbox-caption">College Football, circa 2006.</p>
-    </div>
-  </div>
-
-  <div id="art-10" class="lightbox" role="dialog" aria-modal="true" aria-label="Storm of Horizon, circa 2026.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/BlackAndWhite—StormHorizon.png" alt="Storm of Horizon, circa 2026.">
-      <p class="lightbox-caption">Storm of Horizon, circa 2026.</p>
-    </div>
-  </div>
-
-  <div id="art-11" class="lightbox" role="dialog" aria-modal="true" aria-label="Bedroom of Hector Chavez, circa 2023.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/HectorBedroom.png" alt="Bedroom of Hector Chavez, circa 2023.">
-      <p class="lightbox-caption">Bedroom of Hector Chavez, circa 2023.</p>
-    </div>
-  </div>
 
     <div id="art-12" class="lightbox" role="dialog" aria-modal="true" aria-label="Intrusive Thoughts, circa 2026.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/intrusiveThoughts.gif" alt="Intrusive Thoughts, circa 2026.">
-      <p class="lightbox-caption">Intrusive Thoughts, circa 2026.</p>
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
+        <img src="pics/intrusiveThoughts.gif" alt="Intrusive Thoughts, circa 2026.">
+        <p class="lightbox-caption">Intrusive Thoughts, circa 2026.</p>
+      </div>
     </div>
-  </div>
+
     <div id="art-13" class="lightbox" role="dialog" aria-modal="true" aria-label="Laser Projected Ballet, circa 2015.">
-    <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
-    <div class="lightbox-inner">
-      <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
-      <img src="pics/DanceOnCD.png" alt="Laser Projected Ballet, circa 2015.">
-      <p class="lightbox-caption">Laser Projected Ballet, circa 2015.</p>
+      <a class="lightbox-backdrop" href="#gallery" aria-label="Close image"></a>
+      <div class="lightbox-inner">
+        <a class="lightbox-close" href="#gallery" aria-label="Close image">&times;</a>
+        <img src="pics/DanceOnCD.png" alt="Laser Projected Ballet, circa 2015.">
+        <p class="lightbox-caption">Laser Projected Ballet, circa 2015.</p>
+      </div>
     </div>
-  </div>
 
-
-</ul>
-<button class="btn stories" onclick="window.location.href='00stories.html'">Stories</button>
-<button class="btn poems" onclick="window.location.href='00poems.html'">Poems</button>
-<button class="btn biography" onclick="window.location.href='00biography.html'">Biography</button>
-<button class="btn visualArt" onclick="window.location.href='00visualart.html'">Visual Art</button>
-<button class="btn mwf" onclick="window.location.href='00mwf.html'">M.W.F.</button>
-<button class="btn newsUpdates" onclick="window.location.href='00bopl.html'">BOPL</button>
-
-</main>
+    <nav class="site-nav" aria-label="Secondary">
+      <button class="btn stories" type="button" onclick="window.location.href='00stories.html'">Stories</button>
+      <button class="btn poems" type="button" onclick="window.location.href='00poems.html'">Poems</button>
+      <button class="btn biography" type="button" onclick="window.location.href='00biography.html'">Biography</button>
+      <button class="btn visualArt" type="button" onclick="window.location.href='00visualart.html'">Visual Art</button>
+      <button class="btn mwf" type="button" onclick="window.location.href='00mwf.html'">M.W.F.</button>
+      <button class="btn newsUpdates" type="button" onclick="window.location.href='00bopl.html'">BOPL</button>
+    </nav>
+  </main>
 </body>
 </html>
